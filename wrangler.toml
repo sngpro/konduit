@@ -6,7 +6,7 @@ compatibility_flags = ["nodejs_compat"]
 
 # Set ADMIN_TOKEN as a secret:  npx wrangler secret put ADMIN_TOKEN
 [vars]
-# CORS_ORIGINS = "*"
+CORS_ORIGINS = "*"
 # D1_AUTO_MIGRATE = "true"
 
 # Primary store. Create it with:  npx wrangler d1 create konduit-db
