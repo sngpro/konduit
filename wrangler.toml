@@ -14,7 +14,7 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "konduit-db"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "6e263e9d-cd18-4fe0-bc53-8499f1e5adc7"
 migrations_dir = "migrations"
 
 [observability]
